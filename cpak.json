@@ -4,7 +4,7 @@
   "name": "ZapZap",
   "description": "WhatsApp desktop application written with PyQt6.",
   "version": "4.5.2",
-  "image": "ghcr.io/containerpak/zapzap@sha256:ac266ba58c0d1b99ceb0ba508d92127c06aed8366b6add2016e664acc0cb6113",
+  "image": "ghcr.io/containerpak/zapzap@sha256:9ea42be1f0b8fd2543df2cf3e21eb664607e0d0259f4697c0bfff6de2ae4a935",
   "binaries": [
     "/usr/local/bin/zapzap"
   ],
